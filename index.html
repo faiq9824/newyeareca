@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>for you, ecaaa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600&family=Sniglet:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="loader.css">
+  <link rel="stylesheet" href="password.css">
+  <link rel="stylesheet" href="tod.css">
+</head>
+<body>
+  <div id="hearts-container"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader" role="status" aria-live="polite">
+
+    <span class="sp sp1">✦</span>
+    <span class="sp sp2">✦</span>
+    <span class="sp sp3">✦</span>
+    <span class="sp sp4">✧</span>
+    <span class="sp sp5">✦</span>
+    <span class="sp sp6">✧</span>
+
+    <div class="loader-stage">
+
+      <span class="lh lh1">♥</span>
+      <span class="lh lh2">♡</span>
+      <span class="lh lh3">♥</span>
+      <span class="lh lh4">♡</span>
+
+      <!-- bunny peeking over the bar -->
+      <div class="bunny-wrap">
+        <svg class="bunny" viewBox="0 0 180 142" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <radialGradient id="fur" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffe9f2"/>
+    </radialGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb3d1"/>
+      <stop offset="1" stop-color="#ffdbe9"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#7a4560"/>
+      <stop offset="1" stop-color="#2b1522"/>
+    </radialGradient>
+    <g id="head-shape">
+      <ellipse cx="90" cy="90" rx="50" ry="38"/>
+      <ellipse cx="60" cy="102" rx="22" ry="18"/>
+      <ellipse cx="120" cy="102" rx="22" ry="18"/>
+    </g>
+    <g id="paw-shape">
+      <ellipse cx="62" cy="132" rx="15" ry="9"/>
+      <ellipse cx="118" cy="132" rx="15" ry="9"/>
+    </g>
+  </defs>
+
+  <!-- ears -->
+  <g class="ear ear-l">
+    <g transform="rotate(-10 66 52)">
+      <ellipse cx="66" cy="44" rx="17" ry="40" fill="#eba9c4"/>
+      <ellipse cx="66" cy="44" rx="14.5" ry="37.5" fill="url(#fur)"/>
+      <ellipse cx="66" cy="50" rx="8" ry="27" fill="url(#inner)"/>
+    </g>
+  </g>
+  <g class="ear ear-r">
+    <g transform="rotate(13 114 52)">
+      <ellipse cx="114" cy="44" rx="17" ry="40" fill="#eba9c4"/>
+      <ellipse cx="114" cy="44" rx="14.5" ry="37.5" fill="url(#fur)"/>
+      <ellipse cx="114" cy="50" rx="8" ry="27" fill="url(#inner)"/>
+    </g>
+  </g>
+
+  <!-- head: outline layer, then fur layer -->
+  <use href="#head-shape" fill="#eba9c4" stroke="#eba9c4" stroke-width="6"/>
+  <use href="#head-shape" fill="url(#fur)"/>
+
+  <!-- forehead tuft -->
+  <path d="M82 54 Q86 62 90 54 Q94 62 98 54" fill="none" stroke="#f0bfd3" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- blush -->
+  <ellipse cx="48" cy="106" rx="9" ry="5.5" fill="#ff9fc4" opacity=".5"/>
+  <ellipse cx="132" cy="106" rx="9" ry="5.5" fill="#ff9fc4" opacity=".5"/>
+
+  <!-- whiskers -->
+  <g stroke="#e3a0bb" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <path d="M62 108 L30 101"/><path d="M62 112 L28 112"/><path d="M64 116 L34 122"/>
+    <path d="M118 108 L150 101"/><path d="M118 112 L152 112"/><path d="M116 116 L146 122"/>
+  </g>
+
+  <!-- eyes -->
+  <g class="eyes">
+    <ellipse cx="66" cy="96" rx="7.5" ry="9" fill="url(#iris)"/>
+    <ellipse cx="114" cy="96" rx="7.5" ry="9" fill="url(#iris)"/>
+    <circle cx="68.6" cy="92.4" r="3" fill="#fff"/>
+    <circle cx="116.6" cy="92.4" r="3" fill="#fff"/>
+    <circle cx="63" cy="100.2" r="1.5" fill="#fff" opacity=".85"/>
+    <circle cx="111" cy="100.2" r="1.5" fill="#fff" opacity=".85"/>
+  </g>
+
+  <!-- nose + mouth -->
+  <path d="M85 104 Q90 100 95 104 Q90 110 85 104Z" fill="#ff86b2"/>
+  <path d="M90 108 Q90 114 83 114 M90 108 Q90 114 97 114" fill="none" stroke="#b0607f" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- paws on the bar -->
+  <use href="#paw-shape" fill="#eba9c4" stroke="#eba9c4" stroke-width="5"/>
+  <use href="#paw-shape" fill="url(#fur)"/>
+  <g stroke="#eba9c4" stroke-width="1.6" stroke-linecap="round">
+    <path d="M58 128 V135"/><path d="M66 128 V135"/>
+    <path d="M114 128 V135"/><path d="M122 128 V135"/>
+  </g>
+</svg>
+
+        <span class="spark spark-a"></span>
+        <span class="spark spark-b"></span>
+      </div>
+
+      <!-- progress bar -->
+      <div class="bar" aria-hidden="true">
+        <div class="bar-fill" id="bar-fill"></div>
+      </div>
+
+      <p class="loader-text">
+        <span class="lt-heart">♥</span>
+        <span class="lt-label">A little something for you<span class="dots"><span>.</span><span>.</span><span>.</span></span></span>
+        <span class="lt-heart">♥</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- PASSWORD PAGE (nanti diisi) -->
+  <main id="password-page" hidden>
+    <div class="pw-card">
+      <h1 class="pw-title">ayooo ecaaaa tebak passwordnyaa! 💗</h1>
+      <p class="pw-sub">kalau salah, kamu aku gigit &gt;:O</p>
+      <svg class="cat" viewBox="0 0 200 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<g class="kc" stroke-linecap="round" stroke-linejoin="round">
+<path d="M74 146 Q70 168 75 180 Q84 185 92 178 M126 146 Q130 168 125 180 Q116 185 108 178" fill="none" stroke="#1d1d1d" stroke-width="4.5"/>
+<g class="kc-head">
+<path d="M43 100 Q38 72 45 50 L54 22 Q57 19 61 23 L82 42 Q100 38 118 42 L139 23 Q143 19 146 22 L155 50 Q162 72 157 100 Q100 112 43 100Z" fill="#fff" stroke="#1d1d1d" stroke-width="4.5"/>
+<g stroke="#c9c9d0" stroke-width="6" fill="none"><path d="M86 47 V57"/><path d="M100 46 V60"/><path d="M114 47 V57"/></g>
+<ellipse cx="50" cy="92" rx="8" ry="5" fill="#ffb5c9"/><ellipse cx="150" cy="92" rx="8" ry="5" fill="#ffb5c9"/>
+<g class="kc-eyes"><circle cx="63" cy="84" r="4.6" fill="#1d1d1d"/><circle cx="137" cy="84" r="4.6" fill="#1d1d1d"/></g>
+<path d="M90 85 Q95 94 100 86 Q105 94 110 85" fill="none" stroke="#1d1d1d" stroke-width="3"/>
+<g class="kc-wh-l" stroke="#1d1d1d" stroke-width="3.5" fill="none"><path d="M17 76 L36 79"/><path d="M15 92 L35 90"/></g>
+<g class="kc-wh-r" stroke="#1d1d1d" stroke-width="3.5" fill="none"><path d="M164 79 L184 75"/><path d="M165 90 L185 94"/></g>
+</g>
+<g class="kc-heart"><path d="M100 170 C58 141 44 124 52 108 C61 93 87 95 100 112 C113 95 139 93 148 108 C156 124 142 141 100 170Z" fill="#fbb7cb" stroke="#f59db8" stroke-width="3"/><ellipse cx="76" cy="108" rx="7" ry="4" fill="#ffd6e2" transform="rotate(-25 76 108)"/></g>
+<g class="kc-paw"><path d="M56 101 Q52 112 56 118 M144 101 Q148 112 144 116" fill="none" stroke="#1d1d1d" stroke-width="4.5"/><circle cx="55" cy="127" r="9.5" fill="#fff" stroke="#1d1d1d" stroke-width="4.5"/><circle cx="145" cy="125" r="9.5" fill="#fff" stroke="#1d1d1d" stroke-width="4.5"/></g>
+</g></svg>
+      <div class="pins" aria-label="password 4 digit"><span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span></div>
+      <div class="keypad">
+        <button class="key" type="button" data-k="1">1</button><button class="key" type="button" data-k="2">2</button><button class="key" type="button" data-k="3">3</button><button class="key" type="button" data-k="4">4</button><button class="key" type="button" data-k="5">5</button><button class="key" type="button" data-k="6">6</button><button class="key" type="button" data-k="7">7</button><button class="key" type="button" data-k="8">8</button><button class="key" type="button" data-k="9">9</button><button class="key key0" type="button" data-k="0">0</button>
+      </div>
+      <p class="pw-hint">hint : jadi tanggal jadian kita (bulan, tanggal) 💗</p>
+    </div>
+  </main>
+  <!-- TRUTH OR DARE + HALAMAN PERTANYAAN
+     (ganti blok <section id="tod-page"> lama dengan seluruh isi file ini, tempel setelah </main> halaman password) -->
+<section id="tod-page" hidden>
+  <div class="tod-wrap">
+    <div class="tod-cards">
+      <div class="tod-card tod-truth">
+        <div class="tod-inner">
+          <div class="tod-face tod-front">Truth</div>
+          <div class="tod-face tod-back"><div class="tod-label">Truth</div><p class="tod-text"></p></div>
+        </div>
+      </div>
+      <div class="tod-card tod-dare">
+        <div class="tod-inner">
+          <div class="tod-face tod-front">Dare</div>
+          <div class="tod-face tod-back"><div class="tod-label">Dare</div><p class="tod-text"></p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tod-foot">
+      <button class="coin" id="coin" type="button" aria-label="lempar koin">
+        <span class="coin-shadow"></span>
+        <span class="coin-fly"><span class="coin-body">
+          <span class="coin-face coin-head">Truth</span>
+          <span class="coin-face coin-tail">Dare</span>
+        </span></span>
+      </button>
+      <p class="tod-hint" id="tod-hint">pencet koinnya dulu yaa ♡</p>
+    </div>
+  </div>
+</section>
+
+<section id="quiz-page" hidden>
+  <div class="quiz-card">
+    <svg class="qcat" viewBox="0 0 200 172" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g class="qc" stroke-linecap="round" stroke-linejoin="round" stroke="#1d1d1d" stroke-width="4.5">
+        <g class="qc-head">
+          <path d="M53 72 Q54 52 66 45 Q78 44 86 54 Q98 52 110 54 Q120 43 130 42 Q142 46 146 74 L150 106 L50 106Z" fill="#fff" stroke="none"/>
+          <path d="M53 72 Q54 52 66 45 Q78 44 86 54 Q98 52 110 54 Q120 43 130 42 Q142 46 146 74" fill="none"/>
+          <path d="M86 58 L84 69 M96 57 L95 69 M106 58 L106 68" stroke="#c8c8cc" stroke-width="5" fill="none"/>
+          <ellipse class="qc-cheek" cx="62" cy="98" rx="7" ry="4.5" fill="#ffc2d0" stroke="none"/><ellipse class="qc-cheek" cx="128" cy="97" rx="7" ry="4.5" fill="#ffc2d0" stroke="none"/>
+          <path d="M37 80 L49 83 M38 92 L50 91 M146 76 L158 73" stroke-width="4" fill="none"/>
+          <g class="qc-eyes" stroke="none" fill="#1d1d1d"><circle cx="76" cy="90" r="4.8"/><circle cx="115" cy="90" r="4.8"/></g>
+          <path class="qc-mouth" d="M89 93 Q92 98 95 94 Q98 98 101 93" stroke-width="2.6" fill="none"/>
+          <path class="qc-mad-mouth" d="M88 97 L91 91 L94 97 L97 91 L100 97" stroke-width="2.6" fill="none"/>
+          <path class="qc-angry" d="M65 78 L88 85 M126 78 L104 85" stroke-width="5" fill="none"/>
+        </g>
+        <g class="qc-box">
+          <path d="M137 102 L156 108 L156 148 L134 164Z" fill="#c4935a"/>
+          <path d="M43 100 L137 102 L134 164 L45 158Z" fill="#d6a870"/>
+          <path d="M26 96 L40 90 L45 106 L35 112Z" fill="#d6a870"/>
+          <path d="M145 93 L168 99 L157 109 L142 104Z" fill="#c4935a"/>
+          <g fill="#8a5a30" stroke="none"><circle cx="122" cy="107" r="1.6"/><circle cx="60" cy="106" r="1.6"/><circle cx="80" cy="136" r="1.7"/><circle cx="94" cy="136" r="1.7"/><ellipse cx="87" cy="141" rx="2.2" ry="1.5"/></g>
+          <path d="M70 142 Q68 126 72 121 L78 127 Q87 125 96 127 L102 121 Q106 126 104 142 Q104 150 87 150 Q70 150 70 142Z" fill="none" stroke="#8a5a30" stroke-width="2.4"/>
+        </g>
+        <g class="qc-paws"><ellipse cx="50" cy="101" rx="9" ry="5.5" fill="#fff"/><ellipse cx="138" cy="100" rx="9" ry="5.5" fill="#fff"/></g>
+        <g class="qc-marks" stroke-width="4.5" fill="none"><path d="M148 26 L152 33"/><path d="M158 35 L166 39"/><path d="M160 46 L170 46"/></g>
+        <g class="qc-angry" stroke="#e8404a" stroke-width="3.2" fill="none"><path d="M30 22 Q36 28 30 34 M42 22 Q36 28 42 34"/></g>
+        <g class="qc-angry" stroke="none" fill="#d9d9df"><circle class="qc-puff" cx="44" cy="50" r="5"/><circle class="qc-puff p2" cx="152" cy="48" r="5"/></g>
+      </g>
+      <g class="qc-hearts" fill="#ff7fae" stroke="none" font-size="16"><text x="28" y="62">♥</text><text x="100" y="24">♥</text><text x="170" y="58">♥</text></g>
+    </svg>
+    <span class="quiz-type" id="quiz-type"></span>
+    <h2 class="quiz-q" id="quiz-q"></h2>
+    <div class="quiz-opts" id="quiz-opts"></div>
+  </div>
+</section>
+
+<!-- DARE: katak yang berkeliaran + kotak selamat -->
+<div id="frog-layer" hidden><div class="frog-count" id="frog-count">katak 0/10</div></div>
+
+<section id="frog-win" hidden>
+  <div class="quiz-card">
+    <svg class="wcat" viewBox="0 0 210 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g stroke-linecap="round" stroke-linejoin="round" stroke="#1d1d1d" stroke-width="5.5">
+        <path d="M60 112 L128 112 Q132 140 128 156 L84 158 Q66 156 62 140Z" fill="#fff" stroke="none"/>
+        <path d="M66 118 Q64 150 70 164 Q76 172 84 166 Q86 160 86 156 Q108 150 128 156 Q138 160 134 168 Q128 172 124 164" fill="none"/>
+        <path d="M128 122 L148 120 Q158 118 160 124 Q154 128 148 127 L128 131" fill="#fff"/>
+        <g class="wc-head">
+          <path d="M40 48 Q46 28 62 22 Q80 22 90 38 Q106 42 122 40 Q132 24 142 22 Q158 26 166 52" fill="none"/>
+          <path d="M85 49 V64 M100 48 V66 M116 49 V64" stroke="#c3c3c8" stroke-width="8" fill="none"/>
+          <path d="M23 58 L40 63 M21 74 L37 78 M167 55 L189 58 M171 67 L189 71" stroke-width="4.5" fill="none"/>
+          <circle cx="40" cy="92" r="8" fill="#f9afc6" stroke="none"/><circle cx="157" cy="97" r="8" fill="#f9afc6" stroke="none"/>
+          <circle cx="54" cy="85" r="4.8" fill="#1d1d1d" stroke="none"/><circle cx="145" cy="85" r="4.8" fill="#1d1d1d" stroke="none"/>
+          <path class="wc-mouth" d="M74 86 Q100 80 127 88 Q124 112 108 132 Q101 140 94 132 Q76 110 74 86Z" fill="#f4a5bf"/>
+        </g>
+        <g class="wc-hand">
+          <path d="M10 146 Q6 126 12 112 Q8 98 18 92 Q28 90 32 100 L36 108 L56 106 Q62 112 60 124 L60 148 Q58 158 46 158 L24 158 Q12 158 10 146Z" fill="#fff"/>
+          <path d="M40 120 H54 M40 134 H54" stroke="#c3c3c8" stroke-width="5" fill="none"/>
+        </g>
+      </g>
+      <g fill="#ff7fae" stroke="none"><text class="wc-sp" x="12" y="40" font-size="16">♥</text><text class="wc-sp s2" x="176" y="34" font-size="14">♥</text><text class="wc-sp s3" x="184" y="104" font-size="13">✦</text></g>
+    </svg>
+    <h2 class="quiz-q">selamat! ♡</h2>
+    <p class="win-sub">kamuu berhasil menangkap semua katak</p>
+    <button class="opt single" id="frog-next" type="button"><span>lanjut ♡</span></button>
+  </div>
+</section>
+
+  <!-- PEMILIHAN LAGU (muncul setelah truth/dare selesai) -->
+<section id="music-page" hidden>
+  <h2 class="mp-head">pilih lagunya ♡</h2>
+  <p class="mp-sub">pencet piringannya, bebas yang mana dulu</p>
+  <div class="mp-grid" id="mp-grid"></div>
+
+  <div class="mp-card" id="mp-card">
+    <div class="mp-now">
+      <div class="mp-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="mp-title" id="mp-title">pilih piringannya ♡</div>
+    </div>
+    <div class="mp-bar" id="mp-bar"><div class="mp-fill" id="mp-fill"></div></div>
+    <div class="mp-times"><span id="mp-cur">0:00</span><span id="mp-dur">0:00</span></div>
+    <div class="mp-ctrl">
+      <button type="button" id="mp-prev" aria-label="lagu sebelumnya"><svg viewBox="0 0 24 24"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></button>
+      <button type="button" id="mp-play" class="big" aria-label="putar / jeda"></button>
+      <button type="button" id="mp-next" aria-label="lagu berikutnya"><svg viewBox="0 0 24 24"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></button>
+    </div>
+  </div>
+
+  <button type="button" class="mp-continue" id="mp-continue">lanjut ♡</button>
+</section>
+
+
+
+  <script src="script.js"></script>
+  <script src="loader.js"></script>
+  <script src="password.js"></script>
+  <script src="tod.js"></script>
+  <script src="sky.js"></script>
+  <script src="menu.js"></script>
+  <script src="music.js"></script>
+  <script src="album.js"></script>
+  <script src="puisi.js"></script>
+  <script src="surat.js"></script>
+  <script src="hal.js"></script>
+  <script src="kembang.js"></script>
+
+</body>
+</html>
